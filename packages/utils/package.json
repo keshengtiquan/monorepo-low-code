@@ -1,0 +1,26 @@
+{
+  "name": "@workspace/utils",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint . --ext .vue,.ts,.tsx",
+    "check-types": "vue-tsc --noEmit",
+    "clean": "rm -rf node_modules"
+  },
+  "dependencies": {
+    "@workspace/types": "workspace:*",
+    "lodash-es": "catalog:",
+    "uuid": "catalog:"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "devDependencies": {
+    "@types/lodash-es": "catalog:"
+  },
+  "peerDependencies": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
